@@ -1,0 +1,240 @@
+/* Blue theme styling */
+.navbar {
+    background-color: #ffffff;  /* White background */
+  }
+
+  .navbar-brand {
+    color: #0044cc; /* Blue text for brand */
+  }
+
+  .navbar-brand:hover {
+    color: #0033a0; /* Darker blue on hover */
+  }
+
+  .nav-link {
+    color: #0044cc; /* Blue text for nav links */
+  }
+
+  .nav-link:hover {
+    color: #0033a0; /* Darker blue on hover */
+  }
+
+  .btn-outline-primary {
+    color: #0044cc; /* Blue text for button */
+    border-color: #0044cc; /* Blue border for button */
+  }
+
+  .btn-outline-primary:hover {
+    background-color: #0044cc; /* Blue background on hover */
+    color: #ffffff; /* White text on hover */
+  } 
+ 
+ /* Make sure the footer is attached to the bottom */
+ html, body {
+    height: 100%;
+}
+
+.content {
+    min-height: 100vh;  /* Ensure the content area takes up at least the full height of the viewport */
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    margin-top: auto;  /* Push footer to the bottom */
+}
+
+/* Blue theme styling */
+footer {
+    background-color: #0044cc;  /* Blue background */
+}
+
+footer a {
+    color: #ffffff; /* White text for links */
+}
+
+footer a:hover {
+    color: #a0c8ff;  /* Light blue on hover */
+}
+
+footer .fa {
+    color: #ffffff; /* White color for social icons */
+}
+
+footer .fa:hover {
+    color: #a0c8ff;  /* Light blue for icons on hover */
+}
+
+.navbar {
+    position: sticky;
+    top: 0;  /* Stick the navbar to the top of the page */
+    z-index: 1000;  /* Ensure it stays on top of other content */
+    background-color: #ffffff;  /* White background to match the navbar color */
+    border-bottom: 1px solid #ddd;  /* Optional: Adds a subtle border under the navbar */
+}
+
+/* Increase font size for 'CheckInNow' */
+.navbar-brand {
+    font-size: 1.875rem;  /* Adjust size for the brand */
+}
+
+/* Optional: If you want the navbar links to change color on hover */
+.navbar-nav .nav-link:hover {
+    color: #0033a0;  /* Darker blue on hover */
+}
+
+/* Adjust spacing for navbar items */
+.navbar-nav .nav-link {
+    margin-left: 1rem;  /* Adds spacing between items */
+}
+
+/* Optional: Make the navbar items responsive */
+@media (max-width: 767px) {
+    .navbar-toggler-icon {
+        background-color: #0044cc;  /* Change the hamburger icon color */
+    }
+}
+
+/* Ensure all images have the same size */
+.card-img-top {
+    width: 100%;
+    height: 250px;  /* Fixed height for consistency */
+    object-fit: cover;  /* Ensure the image fits the container without distortion */
+    border-radius: 0.375rem;  /* Rounded corners for the image */
+  }
+  
+  /* Style the card title to match the primary color */
+  .card-title {
+    color: #0033a0;  /* Primary blue color for the title */
+    font-size: 1.5rem;  /* Slightly larger font for better readability */
+  }
+  
+  /* Style the button borders and colors to match the theme */
+  .btn-outline-primary {
+    border-color: #0033a0;  /* Primary blue border */
+    color: #0033a0;  /* Primary blue text */
+  }
+  
+  .btn-outline-primary:hover {
+    background-color: #0033a0;  /* Darker blue on hover */
+    color: #ffffff;  /* White text on hover */
+  }
+  
+  .btn-outline-danger {
+    border-color: #dc3545;  /* Red border for delete button */
+    color: #dc3545;  /* Red text */
+  }
+  
+  .btn-outline-danger:hover {
+    background-color: #dc3545;  /* Dark red on hover */
+    color: #ffffff;  /* White text on hover */
+  }
+  
+  /* Ensure consistent card body padding and spacing */
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  /* Styling the list group items */
+  .list-group-item {
+    font-size: 1rem;  /* Set the font size for list items */
+    border: none;  /* Remove default list item borders */
+  }
+  
+  .card-body.d-flex {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .card-body .btn {
+    margin-right: 10px;  /* Add a small margin between buttons */
+  }
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Keeps the navbar above other content */
+  width: 100%;   /* Ensures the navbar stretches across the width */
+}
+
+/* Make the footer fixed at the bottom */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%; /* Makes sure the footer stretches across the width */
+  z-index: 999; /* Keeps the footer below the navbar */
+  background-color: #ffffff; /* Optional: change to your preferred color */
+  color: #0033a0; /* Optional: change text color to match your theme */
+}
+
+/* Content section: make sure it's taking up the full available space */
+.content {
+  min-height: 100vh; /* Ensures the content area takes up at least the full height of the viewport */
+  padding-bottom: 50px; /* Prevents content from getting hidden behind the footer */
+}    
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff; /* White background */
+    border-bottom: 1px solid #ddd; /* Subtle border at the bottom */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+/* Navbar Brand Styling */
+.navbar-brand {
+    color: #0044cc; /* Blue text for the brand */
+    font-size: 2rem; /* Slightly larger font */
+    font-weight: 600; /* Bold text */
+    letter-spacing: 0.5px; /* Slight spacing for readability */
+    transition: color 0.3s ease-in-out; /* Smooth transition for hover effect */
+}
+
+/* Hover effect for the brand */
+.navbar-brand:hover {
+    color: #0033a0; /* Darker blue on hover */
+}
+
+/* Navbar Link Styling */
+.navbar-nav .nav-link {
+    color: #0044cc; /* Blue color for links */
+    font-weight: 500; /* Slightly bold */
+    padding: 0.5rem 1.2rem; /* Adjust padding for balance */
+    transition: color 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+/* Active link and hover effect */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #0033a0; /* Darker blue for active and hover states */
+}
+
+/* Button Styling */
+.navbar-nav .btn-outline-primary {
+    border-color: #0044cc; /* Blue border */
+    color: #0044cc; /* Blue text */
+    padding: 0.6rem 1.2rem; /* Adjust padding */
+    border-radius: 0.3rem; /* Rounded corners for buttons */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for hover */
+}
+
+/* Button hover effect */
+.navbar-nav .btn-outline-primary:hover {
+    background-color: #0044cc; /* Blue background on hover */
+    color: #ffffff; /* White text */
+}
+
+/* Navbar Toggler Icon */
+.navbar-toggler-icon {
+    background-color: #0044cc; /* Blue hamburger icon */
+}
+
+/* Mobile Navbar: Adjusting hamburger icon and collapsing navbar */
+@media (max-width: 767px) {
+    .navbar-nav .nav-link {
+        font-size: 1rem; /* Slightly smaller font size for mobile */
+    }
+
+    .navbar-toggler-icon {
+        background-color: #0044cc; /* Keep the blue color for mobile toggle */
+    }
+}

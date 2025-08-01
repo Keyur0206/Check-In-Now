@@ -1,0 +1,12 @@
+# Ignore node_modules in all subfolders
+**/node_modules/
+
+# Ignore .env files everywhere
+**/.env
+
+# Ignore log files
+*.log
+
+# Optional: Mac and VS Code junk files
+.DS_Store
+.vscode/

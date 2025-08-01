@@ -1,0 +1,54 @@
+<% layout("/layouts/boilerplate") %>
+<body class="bg-light py-4">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+
+        <div class="card shadow-sm border-0">
+          <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">Edit Listing</h5>
+          </div>
+          <div class="card-body">
+            <form action="/listings/<%= edit.id %>/?_method=PUT" method="POST" enctype="multipart/form-data">
+
+              <div class="mb-3">
+                <label for="title" class="form-label">Title</label>
+                <input type="text" name="title" class="form-control" id="title" value="<%= edit.title %>" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="description" class="form-label">Description</label>
+                <textarea name="description" class="form-control" id="description" rows="3" required><%= edit.description %></textarea>
+              </div>
+
+              <div class="mb-3">
+                <label for="image" class="form-label"> Upload Image </label>
+                <input type="file" name="image" class="form-control" id="image" value="" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="price" class="form-label">Price</label>
+                <input type="text" name="price" class="form-control" id="price" value="<%= edit.price %>" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="location" class="form-label">Location</label>
+                <input type="text" name="location" class="form-control" id="location" value="<%= edit.location %>" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="country" class="form-label">Country</label>
+                <input type="text" name="country" class="form-control" id="country" value="<%= edit.country %>" required>
+              </div>
+
+              <button type="submit" class="btn btn-success w-100">Update Listing</button>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+

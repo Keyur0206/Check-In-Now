@@ -1,0 +1,35 @@
+<nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary fs-3" href="/listings">
+      <i class="fa-solid fa-compass me-2"></i> CheckInNow
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+      <div class="navbar-nav gap-3 align-items-center">
+        <a class="nav-link active fw-semibold text-primary" aria-current="page" href="/listings">Home</a>
+        <a class="nav-link fw-semibold text-primary" href="#">All Listings</a>
+        <a class="nav-link fw-semibold btn btn-outline-primary px-3 py-1 rounded" href="/listings/new">New Listing</a>
+
+        <!-- Search Form -->
+        <form class="d-flex" action="/listings" method="GET" role="search">
+          <input class="form-control me-2" type="search" name="search" placeholder="Search listings..." aria-label="Search">
+          <button class="btn btn-outline-primary" type="submit">Search</button>
+        </form>
+
+        <% if (!curruser) { %>
+          <a class="btn btn-outline-primary fw-semibold px-3 py-1 rounded" href="/login">Login</a>
+          <a class="btn btn-primary fw-semibold px-3 py-1 rounded text-white" href="/signup">Sign Up</a>
+        <% } else { %>
+          <span class="badge bg-light text-primary border border-primary rounded-pill px-3 py-2">
+            Welcome, <%= curruser.username %>
+          </span>
+          <a class="btn btn-primary fw-semibold px-3 py-1 rounded text-white" href="/logout">Log Out</a>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</nav>
